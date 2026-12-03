@@ -1,3 +1,3 @@
 # Relay PDF
 
-- [View relay.pdf](https://github.com/vbvenerable/printme/blob/relay/relay.pdf)
+- relay.pdf · [View in browser](https://github.com/vbvenerable/printme/blob/relay/relay.pdf) · [Download](https://raw.githubusercontent.com/vbvenerable/printme/relay/relay.pdf)
